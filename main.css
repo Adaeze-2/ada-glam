@@ -1,0 +1,76 @@
+ .links{
+    display: flex;
+justify-content: space-between;
+font-style: italic;
+align-items: center;
+padding: 10px;
+
+ }
+ .home{
+    margin-top: 40PX;
+    display: flex;
+    justify-content: space-between;
+    background-color: bisque;
+    padding: 10px;
+
+ }
+ 
+ .top a{
+    text-decoration: none;
+    color: black;
+    margin: 0.9rem;
+ }
+ img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 120px;
+    border-bottom-left-radius: 120px;
+    margin-left: 2rem;
+   
+ }
+ figure{
+    width: 100%;
+    max-width: 17rem;
+   
+ }
+ 
+ button{
+  border: none;
+  color: white;
+   border-radius: 10px;
+  padding: 1rem;
+  background-color: #d68e78;
+ }
+.service{
+  padding: 20px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+ 
+}
+.service h1{
+  font-size: 2.5rem;
+}
+ .form{
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  font-size: 1.1rem;
+  flex-flow: wrap;
+  
+ }
+ .form p{
+   font-size: 1.5rem;
+   font-weight: bolder;
+ }
+ .form ul li{
+  margin: 1rem;
+  list-style-type: none;
+ font-style: unset;
+ }
+ .form ul li::before{
+  content: "🔥";
+  display: inline-block;
+  margin-right: 12px;
+ }
